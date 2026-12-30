@@ -2,7 +2,7 @@
 
 **A theme for [Azuriom](https://azuriom.com)** · Limeris.fr by Sliver91 · [Discord](https://discord.gg/4kV8pgC3Ck) · [limeris.fr](https://limeris.fr)
 
-**[Get it on the Azuriom Market](https://market.azuriom.com/resources/254)** · 4.99 · [Live demo](https://demo.limeris.fr/cyber-sunset)
+**[Get it on the Azuriom Market](https://market.azuriom.com/resources/254)** · €4.99 · [Live demo](https://demo.limeris.fr/cyber-sunset)
 
 ![Cyber Sunset, animated preview](docs/animation.webp)
 
@@ -41,7 +41,7 @@ A neon sunset theme: full-screen artwork, an animated light layer, and vehicles 
 
 # Français
 
-**[Le télécharger sur le Market Azuriom](https://market.azuriom.com/resources/254)** · 4,99 · [Démo en direct](https://demo.limeris.fr/cyber-sunset)
+**[Le télécharger sur le Market Azuriom](https://market.azuriom.com/resources/254)** · 4,99 € · [Démo en direct](https://demo.limeris.fr/cyber-sunset)
 
 Un thème coucher de soleil néon : une illustration plein écran, une lumière animée, et des véhicules sur des cercles holographiques de chaque côté d'un titre géant.
 
